@@ -30,7 +30,7 @@ AI is used as an assistance tool rather than a replacement for independent analy
 | 2026-12-13 | Sequence Diagram | Assisted in representing ticket creation and asynchronous AI processing. | Pending final human verification. |
 | 2026-12-13 | UI Sketch | Generated an employee dashboard concept using fictional ticket data. | Pending final human verification. |
 | 2026-12-13 | Final README | Assisted in organizing documentation links and project status. | Pending final human verification. |
--13 | Project approval request | Assisted in drafting the project approval message. | Submitted and approved by the lecturer. |
+| 2026-12-13 | Project approval request | Assisted in drafting the project approval message. | Submitted and approved by the lecturer. |
 
 ## 4. Output Verification
 
