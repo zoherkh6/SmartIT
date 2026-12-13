@@ -19,7 +19,10 @@ There is a need for a centralized system that improves incident reporting, organ
 
 SmartIT is a web-based IT help desk system designed to centralize and simplify technical support operations.
 
-The system enables employees to submit support tickets, track their status, and receive AI-generated troubleshooting recommendations.
+The system enables employees to submit support tickets
+and track their status, while IT technicians receive
+AI-generated troubleshooting recommendations.
+
 
 IT technicians can manage assigned tickets, update their progress, and document solutions.
 
