@@ -262,5 +262,5 @@ Priority levels:
 - Medium: Additional functionality included in the MVP.
 - Low: Optional or deferred functionality.
 
-**Backlog Link:** Pending creation of GitHub Project.
+**Backlog Link:** [SmartIT – Product Backlog](https://github.com/users/zoherkh6/projects/3/views/1)
 
