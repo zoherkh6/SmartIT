@@ -20,7 +20,6 @@ AI is used as an assistance tool rather than a replacement for independent analy
 | 2026-12-13 | Project selection | Suggested project ideas and evaluated their suitability. | Reviewed and selected by the author. |
 | 2026-12-13 | Project proposal | Assisted in drafting the project proposal and defining the MVP scope. | Pending final verification against course requirements. |
 | 2026-12-13 | README documentation | Assisted in creating the initial repository documentation. | Pending final verification. |
-| 2026-12
 | 2026-12-13 | Requirements engineering | Assisted in writing user stories, acceptance criteria, use cases, non-functional requirements, and business rules. | Pending final human verification. |
 | 2026-12-13 | Product backlog | Suggested development tasks and priority levels. | Backlog manually created by the author. |
 | 2026-12-13 | System architecture | Suggested layered architecture and Repository Pattern. | Pending final human verification. |
