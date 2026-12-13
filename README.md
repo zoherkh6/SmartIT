@@ -29,23 +29,26 @@ The system enables employees to report technical issues, IT technicians to manag
 - AI Integration: External AI API
 - Version Control: Git and GitHub
 
+
 ## Project Documentation
 
 - [Project Proposal and Scope](docs/01-proposal.md)
-- AI Usage Documentation – Planned
-- Software Requirements – Planned
+- [AI Usage Documentation](docs/02-ai-usage.md)
+- [Software Requirements](docs/03-requirements.md)
+- [Product Backlog](https://github.com/users/zoherkh6/projects/3/views/1)
 - System Design – Planned
 - UML Diagrams – Planned
 - User Interface Sketch – Planned
-- Project Backlog – Planned
 
 ## Project Status
 
-Current phase: Proposal and Requirements Planning.
+Current phase: System Design.
+
+The project proposal has been approved.
+Initial requirements and product backlog have been prepared.
 
 Implementation has not started.
 
-Project approval is pending.
 
 ## AI Usage
 
